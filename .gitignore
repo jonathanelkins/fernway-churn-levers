@@ -1,0 +1,22 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Quarto build output (the report is published to GitHub Pages instead)
+/.quarto/
+report.html
+report_files/
+/_site/
+
+# Generated data: the report recreates it from the seed, so never commit it
+data/*.csv
+
+# Personal study notes stay off GitHub (keep them locally)
+ANSWER_SHEET.md
+WALKTHROUGH.md
+
+# OS clutter
+.DS_Store
+Thumbs.db
